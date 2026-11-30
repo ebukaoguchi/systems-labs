@@ -2,7 +2,7 @@
 
 **Laboratory modules for computer organization, architecture, and operating systems**, built, taught, and maintained by [Ebuka Philip Oguchi](https://ebukaoguchi.github.io/), Assistant Professor of Computer and Information Sciences, Spelman College.
 
-Eighteen modules for two courses: SCIS 123 (C++ Programming) and SCIS 216 (Computer Organization and Design). Each module is self-contained: a specification, the slide deck as taught, worked examples, and the exercises set in class. Students can follow their course path below. Instructors can adopt one module or a whole sequence.
+Nineteen modules for two courses: SCIS 123 (C++ Programming) and SCIS 216 (Computer Organization and Design). Each module is self-contained: a specification, the slide deck as taught, worked examples, and the exercises set in class. Students can follow their course path below. Instructors can adopt one module or a whole sequence.
 
 The collection follows one pathway through the machine: source code, then the instruction set, then the datapath. Each module header names its stage on that pathway, its objectives, and what to submit.
 
@@ -14,10 +14,11 @@ Work through the labs in course order. Each lab assumes the ones before it.
 
 1. [Find the Bugs — Debugging and Reading Code in C++](module-cpp-debugging/) (Lab 3)
 2. [One Value, Four Bases — Number Systems in C++](module-cpp-number-systems/) (Lab 4)
-3. [Putting It All Together — The Student Grade Calculator](module-cpp-student-grade-calculator/) (Lab 6)
-4. [Data That Survives the Program — Nested Loops and File Handling in C++](module-cpp-nested-loops-files/) (Lab 8)
-5. [Many Small Jobs, One Menu — User-Defined Functions in C++](module-cpp-functions/) (Lab 9)
-6. [Store the Grid — Arrays and Nested Loops in C++](module-cpp-arrays/) (Lab 10)
+3. [Making Decisions — Branching in C++](module-cpp-branching/) (Lab 5)
+4. [Putting It All Together — The Student Grade Calculator](module-cpp-student-grade-calculator/) (Lab 6)
+5. [Data That Survives the Program — Nested Loops and File Handling in C++](module-cpp-nested-loops-files/) (Lab 8)
+6. [Many Small Jobs, One Menu — User-Defined Functions in C++](module-cpp-functions/) (Lab 9)
+7. [Store the Grid — Arrays and Nested Loops in C++](module-cpp-arrays/) (Lab 10)
 
 ### SCIS 216, Computer Organization and Design
 
@@ -58,6 +59,7 @@ Modules 5 to 9 are the arithmetic datapath group. It opens with the lecture modu
 | 16 | [One Value, Four Bases — Number Systems in C++](module-cpp-number-systems/) | Convert values between binary, octal, decimal, and hexadecimal in C++ | SCIS 123, Lab 4 | Taught, Fall 2026 |
 | 17 | [Many Small Jobs, One Menu — User-Defined Functions in C++](module-cpp-functions/) | Split a menu-driven calculator into small user-defined functions | SCIS 123, Lab 9 | Taught, Fall 2026 |
 | 18 | [Store the Grid — Arrays and Nested Loops in C++](module-cpp-arrays/) | Store and process grids with arrays and nested loops | SCIS 123, Lab 10 | Taught, Fall 2026 |
+| 19 | [Making Decisions — Branching in C++](module-cpp-branching/) | Write `if`, `else if`, and `switch` branches; build one calculator three ways | SCIS 123, Lab 5 | Taught, Fall 2026 |
 
 More modules are in preparation, including the remaining SCIS 123 sequence.
 
