@@ -8,6 +8,12 @@ The collection follows one pathway through the machine: source code, then the in
 
 ## Start here
 
+- [SCIS 123: C++ course path](#scis-123-c-programming)
+- [SCIS 216: computer organization course path](#scis-216-computer-organization-and-design)
+- [All 19 modules](#the-modules) and [instructor adoption](#adopting-these-modules)
+- [Teaching portfolio, course descriptions and syllabi](https://ebukaoguchi.github.io/teaching.html)
+
+
 ### SCIS 123, C++ Programming
 
 Work through the labs in course order. Each lab assumes the ones before it.
@@ -65,7 +71,7 @@ More modules are in preparation, including the remaining SCIS 123 sequence.
 
 **On the roadmap:** a GitHub-based workflow for SCIS 123, a *Getting Started with GitHub* onboarding module with students submitting their lab code through GitHub, designed for the course and scheduled to pilot in a future semester. It will be documented here once it has actually run in the classroom.
 
-**Companion site:** [From Gates to Systems](https://ebukaoguchi.github.io/gates-to-systems/) is the interactive companion to these modules. Every circuit there runs in the browser, with switches to flip and truth tables that follow the inputs.
+**Companion site:** [From Gates to Systems](https://fromgatestosystems.com/) is the interactive companion to these modules. The site presents browser-based logic circuits, components, and system demonstrations. For C++ tracing, see the [TraceFirst companion platform](https://tracefirstlab.com/).
 
 ## Course context
 
